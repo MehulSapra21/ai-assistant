@@ -1,0 +1,21 @@
+# Secrets & Credentials (NEVER commit these)
+.env
+.env.local
+credentials.json
+token.json
+client_secret*.json
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
